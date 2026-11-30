@@ -23,10 +23,38 @@
   "ext": {
  "分类": "电影$1#剧集$2#综艺$3#动漫$4",
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
- 
-  }},
+   }},
   
- 
+ {
+    "key": "xyq_zhuzhu",
+    "name": "🐷猪猪影院",
+    "type": 3,
+    "api": "csp_xyq",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0,
+    "playerType": 1,
+    "ext": {
+        "baseUrl": "https://www.ichuangjia.com",
+        "cateUrl": "https://www.ichuangjia.com/sortlist/{cateId}.html",
+        "cate": "电影&电视&综艺&动漫&短剧",
+        "cateId": "5415&5416&5417&5418&5419",
+        "searchUrl": "https://www.ichuangjia.com/search.html?keyword={wd}",
+        "searchList": "class=\"stui-vodlist__bd clearfix\"&&</ul>",
+        "searchName": "title=\"&&\"",
+        "searchPic": "data-original=\"&&\"",
+        "searchLink": "href=\"&&\"",
+        "detailTitle": "<h1 class=\"title\"><a href=\"&&\">",
+        "detailDesc": "<p class=\"C9gnPS4Jjx col-pd\">&&</p>",
+        "detailPlayList": "class=\"stui-content__playlist clearfix\"&&</ul>",
+        "playName": "title=\"&&\"",
+        "playLink": "href=\"&&\"",
+        "playUrl": "thisUrl = \"&&\"",
+        "playHeader": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        }
+    }
+},
 
 {"key": "MAHUABOX", "name": "🌺麻花影视", "type": 3, "searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "2", "api": "csp_XBPQ",
 "ext": {
