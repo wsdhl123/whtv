@@ -34,6 +34,7 @@
     "quickSearch": 1,
     "changeable": 0,
     "playerType": 1,
+   "jar":"https://gh-proxy.com/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/xyqxbpq.jar",
     "ext": {
         "baseUrl": "https://www.ichuangjia.com",
         "cateUrl": "https://www.ichuangjia.com/sortlist/{cateId}.html",
