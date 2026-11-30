@@ -250,7 +250,7 @@
 {"key": "火狐","name": "🦊火狐采集","type": 1,"api": "https://hhzyapi.com/api.php/provide/vod/","searchable": 1,"quickSearch": 0,"filterable": 1,"categories": [  "内地剧",  "动作片",  "科幻片",  "战争片",  "喜剧片",  "爱情片",  "恐怖片",  "犯罪片",  "剧情片",  "冒险片",  "记录片",  "韩剧",  "香港剧",  "台湾剧",  "欧美剧",  "日剧",  "马泰剧",  "体育赛事",  "综艺",  "动画片",  "中国动漫",  "日本动漫",  "欧美动漫"]},
 {"key":"百度","name":"🎏百度采集","type":1,"api":"https://api.apibdzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":0},
 {"key":"天涯","name":"🎉天涯采集","type":1,"api":"https://tyyszyapi.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":0},
-{"key": "wuyuan", "name": "⭕五源合一", "type": 3, "api": "csp_Js", "searchable": 1,"quickSearch": 1,"filterable": 1, "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/五源合一.js" },
+{"key": "wuyuan", "name": "⭕五源合一", "type": 3, "api": "csp_Js", "searchable": 1,"quickSearch": 1,"filterable": 1, "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/wuyuan.js" },
 
 {"key": "三六零","name": "💡三六｜视频","type": 3,"api": "csp_SP360"},
 {"key":"csp_SP360","name": "💘360","type": 3,"api": "csp_SP33","jar":"https://gh-proxy.com/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/231108.jar"},
