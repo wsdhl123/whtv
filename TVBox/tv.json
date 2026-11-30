@@ -25,38 +25,20 @@
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
    }},
   
- {
-    "key": "xyq_zhuzhu",
-    "name": "🐷猪猪影院",
-    "type": 3,
-    "api": "csp_XYQHiker",
-    "searchable": 1,
-    "quickSearch": 1,
-    "changeable": 0,
-    "playerType": 1,
-   "jar":"https://gh-proxy.com/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/xyqxbpq.jar",
-    "ext": {
-        "baseUrl": "https://www.ichuangjia.com",
-        "cateUrl": "https://www.ichuangjia.com/sortlist/{cateId}.html",
-        "cate": "电影&电视&综艺&动漫&短剧",
-        "cateId": "5415&5416&5417&5418&5419",
-        "searchUrl": "https://www.ichuangjia.com/search.html?keyword={wd}",
-        "searchList": "class=\"stui-vodlist__bd clearfix\"&&</ul>",
-        "searchName": "title=\"&&\"",
-        "searchPic": "data-original=\"&&\"",
-        "searchLink": "href=\"&&\"",
-        "detailTitle": "<h1 class=\"title\"><a href=\"&&\">",
-        "detailDesc": "<p class=\"C9gnPS4Jjx col-pd\">&&</p>",
-        "detailPlayList": "class=\"stui-content__playlist clearfix\"&&</ul>",
-        "playName": "title=\"&&\"",
-        "playLink": "href=\"&&\"",
-        "playUrl": "thisUrl = \"&&\"",
-        "playHeader": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        }
-    }
-},
+{ "key": "苹果","name": "🅰苹果", "type": 3, "api": "csp_AppDrama", "searchable": 1,"quickSearch": 1,"filterable": 1,
+"ext": {
+"appName": "小苹果",
+"publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+"dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+"dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+"pkg": "com.juechufsh.android.xpg1",
+"host": "",
+"site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+"version": "1.0.0.3",
+"decrypt": "0"
+}},
 
+  
 {"key": "MAHUABOX", "name": "🌺麻花影视", "type": 3, "searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "2", "api": "csp_XBPQ",
 "ext": {
 "分类": "电影$dy#电视剧$dsj#综艺$zy#动漫$dm#纪录片$jilupian#体育赛事$tiyusaishi#短剧$duanju",
