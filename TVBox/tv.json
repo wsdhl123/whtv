@@ -23,7 +23,7 @@
   "ext": {
  "分类": "电影$1#剧集$2#综艺$3#动漫$4",
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html",
- "播放数组": "<ul class=\"showplayul\">&&</ul>",
+ "播放数组": "<ul class=\"showplayul\">&&</ul>"
   }},
   
   
