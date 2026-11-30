@@ -22,43 +22,11 @@
   "key": "七五网", "name": "🌈七五网", "type": 3, "api": "csp_XBPQ", "searchable": 1, "quickSearch": 1,
   "ext": {
  "分类": "电影$1#剧集$2#综艺$3#动漫$4",
- "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html",
- "播放数组": "<ul class=\"showplayul\">&&</ul>"
+ "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
+ 
   }},
   
-  
  
-{"key": "FREEOK","name": "🆗FreeOK","type": 3,"searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "1",  "api": "csp_XBPQ",
-"ext": {
-"分类": "电影&剧集&综艺&动漫",
- "分类值": "1&2&3&4",
-"分类url": "https://www.freeokk.pro/show/{cateId}-{area}--{class}-{lang}-------{year}.html",
-"链接前缀": "https://www.freeokk.pro",
-"图片": "data-original=\"&&\"",
-"播放数组": "class=\"module-play-list-content&&</div>",
-"搜索url": "https://www.freeokk.pro/search/{wd}-------------.html",
-"搜索模式": "1",
-"搜索列表": "class=\"module-poster-item&&</a>",
-"搜索列表标题": "title=\"&&\"",
-"搜索列表图片": "data-original=\"&&\"",
-"搜索列表链接": "href=\"&&\"",
-"列表": "class=\"module-poster-item&&</a>",
-"列表标题": "title=\"&&\"",
-"列表图片": "data-original=\"&&\"",
-"列表链接": "href=\"&&\"",
-"标题": "title=\"&&\"",
- "副标题": "module-item-note\">&&</div>",
-"线路数组": "class=\"module-tab-item tab-item&&</a>",
-"线路标题": ">&&<",
-"播放数组": "class=\"module-play-list-content&&</div>",
-"播放列表": "<a&&</a>",
-"播放标题": "<span>&&</span>",
-"播放链接": "href=\"&&\"",
-"播放链接前缀": "https://www.freeokk.pro",
-"剧情": "class=\"module-info-introduction-content\">&&</div>",
-"请求头": "User-Agent$MOBILE_UA" 
-}},
-  
 
 {"key": "MAHUABOX", "name": "🌺麻花影视", "type": 3, "searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "2", "api": "csp_XBPQ",
 "ext": {
