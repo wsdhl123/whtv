@@ -19,33 +19,12 @@
 }},
 
 {
-  "key": "七五网",
-  "name": "七五网",
-  "type": 3,
-  "api": "csp_XBPQ",
-  "searchable": 1,
-  "quickSearch": 1,
-  "filterable": 0,
+  "key": "七五网", "name": "🌈七五网", "type": 3, "api": "csp_XBPQ", "searchable": 1, "quickSearch": 1,
   "ext": {
-    "请求头": "User-Agent$MOBILE_UA",
-    "编码": "UTF-8",
-    "分类": "电影$1#剧集$2#综艺$3#动漫$4",
-    "分类url": "https://www.qn63.com/vt/{cateId}-{catePg}.html",
-    "搜索url": "https://www.qn63.com/vs/{wd}----------{pg}---.html",
-    "数组": "class=\"stui-vodlist__box\"&&</a>",
-    "标题": "title=\"&&\"",
-    "链接": "href=\"&&\"",
-    "图片": "data-original=\"&&\"",
-    "副标题": "<span class=\"pic-text text-right\">&&</span>",
-    "线路数组": "<div class=\"type\">&&</div>",
-    "线路标题": "<span>&&</span>",
-    "播放数组": "<ul class=\"showplayul\">&&</ul>",
-    "播放列表": "<li>&&</li>",
-    "播放标题": ">&&</a>",
-    "播放链接": "href=\"&&\"",
-    "跳转播放链接": "\"url\":\"&&\""
-  }
-},
+ "分类": "电影$1#剧集$2#综艺$3#动漫$4",
+ "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html",
+ "播放数组": "<ul class=\"showplayul\">&&</ul>",
+  }},
   
   
  
