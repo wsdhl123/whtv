@@ -25,7 +25,7 @@
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
    }},
   
-{ "key": "苹果","name": "🅰苹果", "type": 3, "api": "csp_AppDrama", "searchable": 1,"quickSearch": 1,"filterable": 1,
+{ "key": "苹果","name": "🅰苹果", "type": 3, "api": "csp_AppDrama", "searchable": 1,"quickSearch": 1,"filterable": 1,"jar":"https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/Yoursmile.jar"，
 "ext": {
 "appName": "小苹果",
 "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
