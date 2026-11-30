@@ -29,7 +29,7 @@
     "key": "xyq_zhuzhu",
     "name": "🐷猪猪影院",
     "type": 3,
-    "api": "csp_xyq",
+    "api": "csp_XYQHiker",
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 0,
