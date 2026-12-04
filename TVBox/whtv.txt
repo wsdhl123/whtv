@@ -178,7 +178,7 @@ CETV-1中国教育,webview://https://yangshipin.cn/tv/home?pid=600171827
 
 🌏｜网页央视网,#genre#
 CCTV1央视网,webview://https://tv.cctv.com/live/cctv1/
-CCTV2央视网,video://https://tv.cctv.com/live/cctv2/
+CCTV2央视网,webview://https://tv.cctv.com/live/cctv2/
 CCTV3央视网,webview://https://tv.cctv.com/live/cctv3/
 CCTV4央视网,webview://https://tv.cctv.com/live/cctv4/
 CCTV4美洲央视网,webview://https://tv.cctv.com/live/cctvamerica/
