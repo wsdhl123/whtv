@@ -176,27 +176,6 @@ CCTV第一剧场,webview://https://yangshipin.cn/tv/home?pid=600099655
 新疆卫视,webview://https://yangshipin.cn/tv/home?pid=600152138
 CETV-1中国教育,webview://https://yangshipin.cn/tv/home?pid=600171827
 
-🌏｜网页央视网,#genre#
-CCTV1央视网,webview://https://tv.cctv.com/live/cctv1/
-CCTV2央视网,webview://https://tv.cctv.com/live/cctv2/
-CCTV3央视网,webview://https://tv.cctv.com/live/cctv3/
-CCTV4央视网,webview://https://tv.cctv.com/live/cctv4/
-CCTV4美洲央视网,webview://https://tv.cctv.com/live/cctvamerica/
-CCTV4欧洲央视网,webview://https://tv.cctv.com/live/cctveurope/index.shtml
-CCTV5央视网,webview://https://tv.cctv.com/live/cctv5/
-CCTV5+央视网,webview://https://tv.cctv.com/live/cctv5plus/
-CCTV6央视网,webview://https://tv.cctv.com/live/cctv6/
-CCTV7央视网,webview://https://tv.cctv.com/live/cctv7/
-CCTV8央视网,webview://https://tv.cctv.com/live/cctv8/
-CCTV9央视网,webview://https://tv.cctv.com/live/cctvjilu/
-CCTV10央视网,webview://https://tv.cctv.com/live/cctv10/
-CCTV11央视网,webview://https://tv.cctv.com/live/cctv11/
-CCTV12央视网,webview://https://tv.cctv.com/live/cctv12/
-CCTV13央视网,webview://https://tv.cctv.com/live/cctv13/
-CCTV14央视网,webview://https://tv.cctv.com/live/cctvchild/
-CCTV15央视网,webview://https://tv.cctv.com/live/cctv15/
-CCTV16央视网,webview://https://tv.cctv.com/live/cctv16/
-CCTV17央视网,webview://https://tv.cctv.com/live/cctv17/
 
 
 🌏｜河南移动专区,#genre#
