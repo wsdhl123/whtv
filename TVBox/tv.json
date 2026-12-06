@@ -14,7 +14,7 @@
 { "key": "shenhuayun", "name": "神华云", "type": 3, "api": "csp_XBPQ", "searchable": 1,  "quickSearch": 1,  "filterable": 0,
 "ext": {
 "图片": "data-original=\"&&\"",
-"请求头": "Referer$https://www.shenhuayun.com//",
+"请求头": "Referer$https://www.shenhuayun.com/",
 "图片代理": "1",
 "分类url": "https://www.shenhuayun.com/sortlist/{cateId}.html",
 "分类": "电影$7975#电视$7976#综艺$7977#动漫$7978#短剧$7979",
