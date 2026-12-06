@@ -24,7 +24,27 @@
  "分类": "电影$1#剧集$2#综艺$3#动漫$4",
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
    }},
-
+{
+  "key": "zhuzhuyingyuan",  "name": "🎉猪猪影院",  "type": 3,  "api": "csp_XBPQ",  "searchable": 1,  "quickSearch": 1,  "filterable": 0,
+  "ext": {
+    "主页url": "https://www.ichuangjia.com",
+    "分类url": "https://www.ichuangjia.com/sortlist/{cateId}-{catePg}.html;;P",
+    "分类": "电影$5415#电视$5416#综艺$5417#动漫$5418#短剧$5419",
+    "二次截取": "stui-vodlist__bd&&</ul>",
+    "数组": "stui-vodlist__box&&</li>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "链接": "href=\"&&\"",
+    "副标题": "pic-text text-right\">&&</span>",
+    "简介": "p:#desc .stui-pannel_bd->text",
+    "播放数组": "stui-content__playlist&&</ul>",
+    "播放列表": "<li&&</li>",
+    "播放标题": "title=\"&&\"",
+    "播放链接": "href=\"&&\"",
+    "跳转播放数组": "&&",
+    "跳转播放链接": "thisUrl = \"&&\"",
+    "搜索url": "https://www.ichuangjia.com/search.html?keyword={wd}"
+  }},
 
   
 {"key": "MAHUABOX", "name": "🌺麻花影视", "type": 3, "searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "2", "api": "csp_XBPQ",
