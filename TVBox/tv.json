@@ -28,7 +28,7 @@
   "key": "zhuzhuyingyuan",  "name": "🎉猪猪影院",  "type": 3,  "api": "csp_XBPQ",  "searchable": 1,  "quickSearch": 1,  "filterable": 0,
   "ext": {
     "主页url": "https://www.ichuangjia.com",
-    "分类url": "https://www.ichuangjia.com/sortlist/{cateId}-{catePg}.html;;P",
+    "分类url": "https://www.ichuangjia.com/sortlist/{cateId}/last-{catePg}.html,
     "分类": "电影$5415#电视$5416#综艺$5417#动漫$5418#短剧$5419",
     "二次截取": "stui-vodlist__bd&&</ul>",
     "数组": "stui-vodlist__box&&</li>",
