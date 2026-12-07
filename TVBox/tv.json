@@ -204,7 +204,7 @@
 "ext": {
  "图片": "src=\"&&\"",
 "分类url": "https://www.tvb33.com/vodshow/{cateId}-{area}--{class}-{lang}-------{year}.html",
-"分类": "电影$1#剧集$2#综艺$3#动漫$4短剧$6"
+"分类": "电影$1#剧集$2#综艺$3#动漫$4#短剧$6"
 }},
 
  
@@ -298,9 +298,8 @@
 ],
 
 "lives": [
-
 {"name":"live","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/wsdhl123/whtv/refs/heads/master/TVBox/whtv.txt","playerType":2,"timeout":10} 
-
+],
 
 "ijk": [
 {"group": "软解码","options": [
