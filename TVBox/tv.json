@@ -268,9 +268,9 @@
 
 
 {"key": "三六零","name": "💡三六｜视频","type": 3,"api": "csp_SP360"},
-{"key":"csp_SP360","name": "💘360","type": 3,"api": "csp_SP33","jar":"https://ghproxy.net/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/231108.jar"},
-{"key":"MGT","name":"🍋芒果","type":3,"api":"csp_Mtv","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://ghproxy.net/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/231108.jar"},
-{"key":"csp_IQIYI","name": "🥝爱奇艺","type":3,"api":"csp_Itv","quickSearch": 1,"searchable": 1,"filterable": 1,"changeable": 0,"jar":"https://ghproxy.net/https://raw.githubusercontent.com/wsdhl123/whtv/master/TVBox/231108.jar"},
+{"key":"csp_SP360","name": "💘360","type": 3,"api": "csp_SP33"},
+{"key":"MGT","name":"🍋芒果","type":3,"api":"csp_Mtv","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_IQIYI","name": "🥝爱奇艺","type":3,"api":"csp_Itv","quickSearch": 1,"searchable": 1,"filterable": 1,"changeable": 0},
 {"key":"Aid","name":"🚑急救教学","type":3,"api":"csp_FirstAid","searchable":0,"quickSearch":0,"filterable":0,"changeable":0},
 
 {"key": "csp_Bili1","name": "🅱️哔哩合集", "type": 3, "api": "csp_Bili", "searchable": 1, "quickSearch": 1, "filterable": 1,
