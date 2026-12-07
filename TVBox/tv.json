@@ -34,12 +34,6 @@
  "分类url": "https://www.qwmp4.com/ms/{cateId}-{area}--{class}-{lang}-------{year}.html"
    }},
 
-  
-{"key": "XSJYY","name": "🎉新视觉影院","type": 3, "api": "csp_XBPQ", "searchable": 1,  "quickSearch": 1,  "filterable": 0,
-"ext": {
-"分类url": "https://www.suzhitong.com/sortlist/{cateId}.html",
-"分类": "电影$5566#电视$5567#综艺$5568#动漫$5569#短剧$5570"
-}},
 
   
 {"key": "MAHUABOX", "name": "🌺麻花影视", "type": 3, "searchable": 1, "quickSearch": 1, "changeable": 0, "playerType": "2", "api": "csp_XBPQ",
