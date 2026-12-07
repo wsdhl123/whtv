@@ -35,10 +35,10 @@
    }},
 
   
-{"key": "zhuzhuyingyuan","name": "🎉猪猪影院","type": 3, "api": "csp_XBPQ", "searchable": 1,  "quickSearch": 1,  "filterable": 0,
+{"key": "XSJYY","name": "🎉新视觉影院","type": 3, "api": "csp_XBPQ", "searchable": 1,  "quickSearch": 1,  "filterable": 0,
 "ext": {
-"分类url": "https://www.ichuangjia.com/sortlist/{cateId}.html",
-"分类": "电影$5415#电视$5416#综艺$5417#动漫$5418#短剧$5419"
+"分类url": "https://www.suzhitong.com/sortlist/{cateId}.html",
+"分类": "电影$5566#电视$5567#综艺$5568#动漫$5569#短剧$5570"
 }},
 
   
