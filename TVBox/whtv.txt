@@ -405,7 +405,7 @@ CNA新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 
 🌏｜新乡本地,#genre#
 
-新乡新闻综合,video://https://web.guangdianyun.tv/tv/3706?uin=4436
+新乡新闻综合,webview://https://web.guangdianyun.tv/tv/3706?uin=4436
 
 
 
