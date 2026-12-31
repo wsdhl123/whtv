@@ -293,7 +293,14 @@ CNA新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 🌏｜新乡本地,#genre#
 
 新乡新闻综合,webview://https://web.guangdianyun.tv/tv/3706?uin=4436
-
+卫辉电视台,http://111.7.129.50:80/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226538/index.m3u8
+辉县新闻综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227332/index.m3u8
+获嘉综合频道,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227097/index.m3u8
+原阳新闻综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227069/index.m3u8
+延津新闻综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227098/index.m3u8
+封丘新闻综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226595/index.m3u8
+封丘二套,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226346/index.m3u8
+长垣综合频道,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227313/index.m3u8
 
 
 
