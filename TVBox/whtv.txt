@@ -282,12 +282,11 @@ CGTN英语,http://vod.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/100001
 
 
 
-🌏｜港澳台频道,#genre#
-凤凰中文台,https://qctv.fengshows.cn/live/0701pcc72.flv
-凤凰资讯台,https://qctv.fengshows.cn/live/0701pin72.flv
-凤凰香港台,http://qctv.fengshows.cn/live/0701phk72.flv
-CNA新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+🌏｜凤凰卫视,#genre#
+凤凰中文台,http://127.0.0.1:8099/chinese.flv
+凤凰资讯台,http://127.0.0.1:8099/info.flv
+凤凰香港台,http://127.0.0.1:8099/hongkong.flv
+
 
 
 
