@@ -291,7 +291,7 @@ CGTN英语,http://vod.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/100001
 
 
 🌏｜新乡本地,#genre#
-
+新乡公共频道,webview://https://web.guangdianyun.tv/tv/3708?uin=4436
 新乡新闻综合,webview://https://web.guangdianyun.tv/tv/3706?uin=4436
 卫辉电视台,http://111.7.129.50:80/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226538/index.m3u8
 辉县新闻综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227332/index.m3u8
